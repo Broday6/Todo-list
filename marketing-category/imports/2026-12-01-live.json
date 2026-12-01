@@ -8,25 +8,26 @@
    "name": "2026-12-01-live Assembly-Bill of Materials part 1 of 3.csv",
    "recordType": "Assembly/Bill of Materials",
    "rows": 24000,
-   "sha256": "40db90426fe63f9a2b25c2adcd91fad1fb06f4049f0ff16915a2f4d8df7b5b1e"
+   "sha256": "e7930b523b58a2e105909d5375a18a276ca48c7ff4e91c7fedc965cfa821175a"
   },
   {
    "name": "2026-12-01-live Assembly-Bill of Materials part 2 of 3.csv",
    "recordType": "Assembly/Bill of Materials",
    "rows": 24000,
-   "sha256": "b58170b586b621f2f025d160fbd7068a619ae1334c93689d7029cc0c6d69a298"
+   "sha256": "ee46fb4f643392e7e0042620cc7483fbff9c669bbb5ba90ee62c7f6b11620213"
   },
   {
    "name": "2026-12-01-live Assembly-Bill of Materials part 3 of 3.csv",
    "recordType": "Assembly/Bill of Materials",
    "rows": 9768,
-   "sha256": "401c95597953d95a96eed47664cb6bf348497fc9ceb5833312eec63982155a89"
+   "sha256": "ab600daa0d2ba137441ba75839b488b39ea77bb958f47f4c61bf16f627717183"
   },
   {
    "name": "2026-12-01-live Kit-Package.csv",
    "recordType": "Kit/Package",
    "rows": 213,
-   "sha256": "1bc51ae511641ed27ba60df1e231b885c1ee7208d079c9697eef0582b3801476"
+   "sha256": "6921c755d59aa871021e5a4b932eaf1b277e0fc882380e369d6ddedeae387006"
   }
- ]
+ ],
+ "shaNote": "sha256 of the committed blob (git show), LF line ends"
 }
