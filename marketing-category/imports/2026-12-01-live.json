@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "status": "ready",
+ "status": "held",
  "source": "search 14260 live pull",
  "total": 57981,
  "files": [
@@ -29,5 +29,6 @@
    "sha256": "6921c755d59aa871021e5a4b932eaf1b277e0fc882380e369d6ddedeae387006"
   }
  ],
- "shaNote": "sha256 of the committed blob (git show), LF line ends"
+ "shaNote": "sha256 of the committed blob (git show), LF line ends",
+ "note": "3 Assembly parts (24,000 + 24,000 + 9,768 rows) held: over the 5,000-row standing limit; Ultron cards mc-2026-12-01-live-1/2/3 wait for Go. Kit-Package (213 rows, blank check passed) not imported: NetSuite Import Assistant showed \"An unexpected error has occurred\" 3 times on the step after Import Options/Field Mapping; no job ran; next PC run retries."
 }
