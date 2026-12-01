@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-01",
+ "status": "ready",
+ "source": "search 14260 live pull",
+ "total": 57981,
+ "files": [
+  {
+   "name": "2026-12-01-live Assembly-Bill of Materials part 1 of 3.csv",
+   "recordType": "Assembly/Bill of Materials",
+   "rows": 24000,
+   "sha256": "40db90426fe63f9a2b25c2adcd91fad1fb06f4049f0ff16915a2f4d8df7b5b1e"
+  },
+  {
+   "name": "2026-12-01-live Assembly-Bill of Materials part 2 of 3.csv",
+   "recordType": "Assembly/Bill of Materials",
+   "rows": 24000,
+   "sha256": "b58170b586b621f2f025d160fbd7068a619ae1334c93689d7029cc0c6d69a298"
+  },
+  {
+   "name": "2026-12-01-live Assembly-Bill of Materials part 3 of 3.csv",
+   "recordType": "Assembly/Bill of Materials",
+   "rows": 9768,
+   "sha256": "401c95597953d95a96eed47664cb6bf348497fc9ceb5833312eec63982155a89"
+  },
+  {
+   "name": "2026-12-01-live Kit-Package.csv",
+   "recordType": "Kit/Package",
+   "rows": 213,
+   "sha256": "1bc51ae511641ed27ba60df1e231b885c1ee7208d079c9697eef0582b3801476"
+  }
+ ]
+}

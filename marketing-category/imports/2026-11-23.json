@@ -1,8 +1,8 @@
 {
  "date": "2026-11-23",
- "status": "held",
+ "status": "superseded",
  "queuedBy": "Marketing Category Report routine (cloud)",
- "note": "NetSuite capped the emailed report at 10,000 rows ([TRUNCATED - LIMIT REACHED]). The filled file is identical to 2026-11-20 Assembly-Bill of Materials.csv (same sha256 54392bda...), which is still held for Brody's Go, so no new file is queued. The full list still needs the export of saved search 14260 (fullExport below; the Nov 20 one has not run). | PC worker 2026-11-23 08:10 CT: no new file to import; the identical Nov 20 file (sha256 54392bda...) is still held for Brody's Go (OVER_LIMIT card on Ultron). fullExport not run: saved search 14260 is still not on the PC worker's page list (ops/url_guard.py); that change was refused by the PC permission check on Nov 20 and waits on Brody (card on Ultron).",
+ "note": "replaced by 2026-12-01-live (search 14260)",
  "files": [],
  "fullExport": {
   "status": "ready",
