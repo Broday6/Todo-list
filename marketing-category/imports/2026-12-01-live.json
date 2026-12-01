@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "status": "held",
+ "status": "imported",
  "source": "search 14260 live pull",
  "total": 57981,
  "files": [
@@ -30,5 +30,19 @@
   }
  ],
  "shaNote": "sha256 of the committed blob (git show), LF line ends",
- "note": "3 Assembly parts (24,000 + 24,000 + 9,768 rows) held: over the 5,000-row standing limit; Ultron cards mc-2026-12-01-live-1/2/3 wait for Go. Kit-Package (213 rows, blank check passed) not imported: NetSuite Import Assistant showed \"An unexpected error has occurred\" 3 times on the step after Import Options/Field Mapping; no job ran; next PC run retries."
+ "note": "3 Assembly parts (24,000 + 24,000 + 9,768 rows) held: over the 5,000-row standing limit; Ultron cards mc-2026-12-01-live-1/2/3 wait for Go. Kit-Package (213 rows, blank check passed) not imported: NetSuite Import Assistant showed \"An unexpected error has occurred\" 3 times on the step after Import Options/Field Mapping; no job ran; next PC run retries. | 16:07 PC run: CSV Import Status shows Brody imported all four files himself at 8:28-8:44 am (0 errors). Kit spot check 3757756=Beams, 3757988=Mantels. Search 14260: 57,981 -> 4,411 items without a Marketing category. PC did not re-import.",
+ "imported": {
+  "job": "Brody manual uploads 2026-12-01 8:28-8:44 am",
+  "processed": 213,
+  "updated": 213,
+  "errors": 0,
+  "held": 0,
+  "at": "2026-12-01T22:15:00Z",
+  "files": {
+   "Kit-Package": "mktcat-2026-12-01-kits-213.csv 213/213",
+   "Assembly part 1": "mktcat-2026-12-01-assembly-part1-24000.csv 24000/24000",
+   "Assembly part 2": "mktcat-2026-12-01-assembly-part2-19787.csv 19787/19787",
+   "Assembly part 3": "mktcat-2026-12-01-assembly-part3-9570.csv 9570/9570"
+  }
+ }
 }
