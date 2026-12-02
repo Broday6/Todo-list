@@ -1,6 +1,6 @@
 {
  "note": "Days archived from Brody's board. Each entry is the day exactly as it was on the board.",
- "cut": "2026-11-17",
+ "cut": "2026-11-18",
  "days": {
   "2026-09-02": {
    "blocks": [
@@ -14638,6 +14638,488 @@
     "n16-15",
     "n16-16"
    ]
+  },
+  "2026-11-17": {
+   "blocks": [
+    {
+     "id": "n17-1",
+     "start": "08:00",
+     "end": "08:20",
+     "title": "Check and respond to emails",
+     "sub": "Daily · 20 min. 12 to-dos from key people (2 new, both Barron), 4 other actions (case alert, Melissa's catalog PDF, BugHerd #9080, Athos feed). Work them from the Inbox section above.",
+     "done": false,
+     "links": [
+      {
+       "label": "Email: Inbox triage, Nov 17",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJoyJUdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ],
+     "prepDismissed": true
+    },
+    {
+     "id": "n17-2",
+     "start": "08:20",
+     "end": "08:40",
+     "title": "Review daily metrics & KPIs",
+     "sub": "Daily · 20 min. Mon $246,677, -9% vs last Mon (428 orders, +2%). AD -18% (smaller orders), Millwork.com +150%, Ekena +27%. Details in the Sales section above.",
+     "done": true,
+     "links": [
+      {
+       "label": "Email: Sales pulse, Nov 17",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJoyJUbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ],
+     "claudeDid": true
+    },
+    {
+     "id": "n17-3",
+     "start": "08:40",
+     "end": "09:00",
+     "title": "Team check-in",
+     "sub": "Daily · 20 min. The check-in goes from your PC. Hayden didn't answer yesterday's.",
+     "done": true
+    },
+    {
+     "id": "n17-4",
+     "start": "09:00",
+     "end": "09:30",
+     "title": "Phone interview: Byron Brown",
+     "sub": "Teams. Tier A (UNT).",
+     "done": true,
+     "meeting": true
+    },
+    {
+     "id": "n17-5",
+     "start": "09:30",
+     "end": "10:00",
+     "title": "Barron transfer: sync with Tory",
+     "sub": "Daniel named you and Tory as leads (\"move forward FAST\"). Tory wants one checklist (Barron Transfer.xlsx) and one main contact, and a sync this morning. Agree who owns what, then reply on the thread.",
+     "done": true,
+     "taskIds": [],
+     "top": true
+    },
+    {
+     "id": "n17-6",
+     "start": "10:00",
+     "end": "11:00",
+     "title": "G5: Miva one-product category test, then the 33-product cleanup",
+     "sub": "This week's Tuesday focus. Files are in beams-mantels-audit/out/miva/: test BMSTRPS_P with Overwrite Product Category Assignments, check it in Miva admin, then run the full file.",
+     "done": true,
+     "taskIds": [],
+     "top": true,
+     "thread": [
+      {
+       "role": "user",
+       "text": "What does this mean?",
+       "t": "2026-11-17T16:15:45.199Z"
+      },
+      {
+       "role": "claude",
+       "text": "**What you're meant to do:** From 10:00 to 11:00 today (Tuesday, Nov 17) you're doing a two-step Miva category fix. First, a one-product test: import the BMSTRPS_P file using the 'Overwrite Product Category Assignments' option, then check in Miva admin that the product's categories look right. Second, once the test looks good, run the full file to clean up the categories for all 33 products. The block says Claude runs the files and you sign in to Miva and give the OK. The files are in beams-mantels-audit/out/miva/ (the Broday6/todo-list repo).\n\n**Where it came from:** It comes from your 'G5 game plan (Q1)' plan, the task 'Miva: one-product category test, then the 33-product grid cleanup' in the group 'Group 5 game plan: Q1'. The data doesn't name any email or person behind it, so I can't say who first asked for it. If you need that, press Dig deeper.\n\n**Why it matters:** Miva import files change live store data. That's why the test goes first: if the overwrite option does something unexpected, only one product (BMSTRPS_P) is affected instead of 33. The task was also due 2026-11-06, so it's overdue, and it's your top item for today.\n\n**What done looks like:**\n- The BMSTRPS_P test import has been run in Miva admin and you've checked that its categories match what the plan expects.\n- You've told Claude the test looks right, so the full 33-product file can be run (after a check for duplicate or missing product codes).\n- The full file has been imported, and a final run checklist plus a before/after category list are saved to the repo.\n- Claude has searched your Outlook mail for any reply about the test result or Miva problems that could affect the full run. The data doesn't list any specific email subjects for this.\n\n**Open question for you:** Please confirm you want to proceed, and that you'll run the BMSTRPS_P test import in Miva admin and report what you see before the full file is run.",
+       "t": "2026-11-17T16:15:50.745Z"
+      },
+      {
+       "role": "user",
+       "text": "Why do we want to do this what is the major benefit?",
+       "t": "2026-11-17T16:16:46.258Z"
+      },
+      {
+       "role": "claude",
+       "text": "The data doesn't spell out the business benefit, so I can only tell you what it shows. The task is called a 'grid cleanup' for 33 products, and the fix is to overwrite their category assignments in Miva so each product sits in the categories the Group 5 game plan expects. The likely payoff is that products show up in the right category pages on the store, but that is my reading of the task, not something the data states. The plan itself (the G5 game plan (Q1) link in the task) is where the stated reasoning would be, and I can't see its contents from here. If you want me to read the plan and pull out the exact reason, press Dig deeper. One more practical point: the task is overdue (due Nov 6), and the one-product test first is there so a mistake only touches BMSTRPS_P instead of all 33.",
+       "t": "2026-11-17T16:16:49.123Z"
+      },
+      {
+       "role": "user",
+       "text": "we should have done this yesterday when you created the new categories but you did it manually which shouldn tbe too bad with 33 items. am i right?",
+       "t": "2026-11-17T16:17:32.071Z"
+      },
+      {
+       "role": "claude",
+       "text": "I can't confirm that from the data. It doesn't say anything about new categories being created yesterday, or about anyone doing the work by hand, so I don't know what was already done. What I can see is that the task calls for importing files into Miva with the 'Overwrite Product Category Assignments' option, and that it was due Nov 6, so it is overdue. If it was done manually for some products, the one-product test on BMSTRPS_P would still be a good check, since the overwrite option replaces whatever categories a product has now. Doing 33 products by hand is possible, but the import is likely faster and more consistent, and that is my reading, not something the data states. To check what was actually done, press Dig deeper so I can look at the repo files and your Outlook mail.",
+       "t": "2026-11-17T16:17:34.764Z"
+      }
+     ],
+     "dropped": {
+      "on": "2026-11-17"
+     }
+    },
+    {
+     "id": "n17-7",
+     "start": "11:00",
+     "end": "12:00",
+     "title": "PPC Ad Review",
+     "sub": "Creative Lounge - Heath, with Lauren, Daniel, Hayden, James, Andrew and the E-Com team. The Power Hour at 11 is canceled.",
+     "done": true,
+     "meeting": true
+    },
+    {
+     "id": "n17-8",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Ashanti Yow - Interview",
+     "sub": "Creative Lounge - Heath, in person, moved from Monday. Daniel, Alejandra, Ethan, Hayden, Lauren and Andrew are on the invite. Your email to her said Monday 10 AM, so confirm she knows.",
+     "done": true,
+     "meeting": true
+    },
+    {
+     "id": "n17-9",
+     "start": "13:00",
+     "end": "13:30",
+     "title": "Phone interview: Maneesha Kotagiri",
+     "sub": "Teams. Tier A: 8 years of Shopify, Amazon, Walmart and Magento listings. Ask about the gap since Aug 2025 and whether her California jobs were remote.",
+     "done": false,
+     "meeting": true
+    },
+    {
+     "id": "n17-10",
+     "start": "13:30",
+     "end": "13:50",
+     "title": "Hiring decision: Ashanti, Byron, Maneesha",
+     "sub": "Pick who moves on and whether an offer goes out this week. Then paste the phone-screen message to Lybah and Daniela in Handshake.",
+     "done": false,
+     "taskIds": [
+      "hire1116"
+     ],
+     "top": true
+    },
+    {
+     "id": "n17-11",
+     "start": "14:00",
+     "end": "14:30",
+     "title": "Andrew X Brody Weekly Sync",
+     "sub": "Teams. Tentative. Prep: you owe Andrew: walk him through how you built your tracking dashboard; Andrew owes you: clear the Inaccurate AD Items alert (NetSuite only), resolve the CCKETS parent with Procurement.",
+     "done": false,
+     "meeting": true
+    },
+    {
+     "id": "n17-12",
+     "start": "14:30",
+     "end": "15:00",
+     "title": "Review the PVC Brackets descriptions and category page",
+     "sub": "Ethan has waited since Nov 11. Claude can do this; give it to Claude from the Tasks tab.",
+     "done": false,
+     "taskIds": [
+      "in1112-1"
+     ]
+    },
+    {
+     "id": "n17-13",
+     "start": "15:00",
+     "end": "15:30",
+     "title": "Bug Herds — complete 5 (Rock: under 10)",
+     "sub": "Rock time · 30 min. 5 open on your list (0 new, 0 with new comments since Monday). Tory @mentioned you on #9080 (Ekena price lower than the e-com sites; NetSuite List Price looks too low), which isn't on your list. Work them on the BugHerd tab. Only you decide what goes to Web Dev.",
+     "done": false
+    },
+    {
+     "id": "n17-14",
+     "start": "15:30",
+     "end": "15:50",
+     "title": "Cases — complete 10",
+     "sub": "Daily · 20 min. 6 open from search 16559, oldest first: 0981370, 0981677, 0981981, 0982016, 0982436, 0982447. 0982536 went to Kody (Home Depot order) and is closed. Off the search already (likely closed in NetSuite): 0981370, 0981677, 0981981, 0982016. Details on the Cases tab.",
+     "done": false
+    },
+    {
+     "id": "pp1117-1",
+     "start": "15:50",
+     "end": "16:10",
+     "title": "Promo prep: Advaning Black Friday & Cyber Monday promo",
+     "sub": "Starts Nov 23. Left to do: Set up the promo pricing (Advaning asked); Confirm setup with Advaning. Write the emails from the Promotions tab.",
+     "done": false,
+     "taskIds": []
+    },
+    {
+     "id": "n17-15",
+     "start": "16:40",
+     "end": "17:00",
+     "title": "Wrap",
+     "sub": "Daily · 20 min. Log what got done. If there's time: Set the week and Clean up the board (both carried from Monday), the Barron store item list, Melissa's catalog PDF (due Thu). Tomorrow: Product Category Group Meetings 9:30 (tentative); focus is Black Friday (Advaning pricing, the AD email); beam test 2-week check.",
+     "done": false
+    }
+   ],
+   "log": [
+    {
+     "t": "07:19",
+     "text": "Hourly 7:12: Teams nothing new. Cases & BugHerd: 3 new cases (7 open; 0982536 is a Home Depot order, going to Kody), 0 pricing, 8 fix alerts, 4 FYI; BugHerd 0 new, 1 comment (#9080 mention), 0 moves. Hiring: 2 new Handshake applicants, 0 replies, 0 drafts. Auto prepped the email and metrics blocks. Plan: Andrew 1:1 prep, Promo prep block 3:50 (Advaning). Trim: archived Nov 2. Missed-mail sweep: 1 added (Vantage samples).",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "08:17",
+     "text": "Hourly 8:12: Teams nothing new; Live chat no backlog. Auto: nothing to take, 2 run rows synced. Check-in: 3 reply drafts marked (Tory Barron reply covers in1117-1 and -2; Jordan Vantage samples reply), 3 case alerts set no reply; meetings already on the plan; Handshake: Reece Still and Sohan Reddy Podduturi added, E-Commerce posting expires within 7 days. Hiring: no new candidate mail.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "08:29",
+     "text": "Reviewed Claude’s work: Review daily metrics & KPIs",
+     "kind": "auto",
+     "ref": "n17-2"
+    },
+    {
+     "t": "08:29",
+     "text": "Done: Review daily metrics & KPIs",
+     "kind": "auto",
+     "ref": "ho-blk-n17-2"
+    },
+    {
+     "t": "09:16",
+     "text": "Hourly 9:12: Teams nothing new; Live chat no backlog. Check-in posted 9:13 by the PC; Andrew: no need. Auto: nothing to take, 6 run rows synced. Hiring: no new candidate mail.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "09:49",
+     "text": "Finished: Team check-in",
+     "kind": "auto",
+     "ref": "n17-3"
+    },
+    {
+     "t": "10:15",
+     "text": "Finished: Barron transfer: sync with Tory",
+     "kind": "auto",
+     "ref": "n17-5"
+    },
+    {
+     "t": "10:20",
+     "text": "Hourly 10:12: Teams 1 new FYI (Wade: shutter visualizer pinned in Claude), no new asks. Check-in: Andrew and Lauren said no; Hayden no reply yet. Hiring: no new applicant mail. Auto: nothing to take. 5 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "11:45",
+     "text": "Hourly 11:12: Teams 1 new FYI (Andrew: custom on-brand HTML footers for Ekena), no new asks. Check-in: Hayden still no reply. Auto: took 2 Barron tasks. br1117-2: Barron store has no working product pages (37 grid items all 404; AZ Faux categories all 404), comparison sent to your PC. br1117-4: 45 of 46 categories have no intro copy. Ads: nothing new. Hiring: no new candidate mail. 4 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "12:30",
+     "text": "Hourly 12:12: Teams 2 new asks: Andrew (OK to add custom footers to Ekena category pages, or run them by you first?) and Tory (one 'Barron Designs' lead source in NetSuite or one per domain?). Check-in: Hayden still no reply. Cases: 0982536 closed (now Kody's, Home Depot order), 6 open, no new case emails; no new BugHerd mail. Auto: nothing to take. Hiring: no new candidate mail. 5 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "13:20",
+     "text": "Hourly 1:12: Teams 1 new ask (Hayden: post the job listing on LinkedIn?), already answered by you; Andrew's footer ask and Tory's lead-source ask look handled. Hiring: Angelica (Passed) sent a follow-up, no email; Maneesha marked for you to set Passed. Auto: nothing to take. 5 run rows synced. Team and Promotions refreshed: no new promotions.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "14:27",
+     "text": "Hourly 2:12: Teams 2 new asks: Liam (send him the E-Comm job description and offer to pass on) and Andrew (how long SEO title/meta/H1 updates take to show on Depot). Check-in: Hayden still no reply. Auto: prepped the 3:00 Bug Herds block (new #9080 price mention, draft comment) and the 3:30 Cases block (nothing new). Hiring: no new candidate mail. 3 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "15:20",
+     "text": "Hourly 3:12: Teams 3 new asks: Andrew (re-index 7 Depot category pages today), Sam (fill the 2027 Van Dyke's sheet: MSRP, MAP, cost) and Daniel (help Sam with that sheet; looks handled, you're on it). Check-in: Hayden no reply. Cases & BugHerd: 0 new cases (6 open), no pricing or alert mail, no BugHerd mail. Auto: nothing to take. Hiring: no new candidate mail. 3 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "16:20",
+     "text": "Hourly 4:12: Teams 1 new ask (Tory: which address for the Barron sites; looks handled, Ethan answered) and 1 FYI (Ethan: AZ site will list 'A Barron Design'); Tory's lead-source ask settled by Ethan (one 'Barron Designs'). Check-in: Hayden no reply. Hiring: 1 new Indeed applicant (Kayla McMann), no replies. Auto: prepped the 4:40 Wrap. Team: Daniel sent notes on 5 Black Friday test emails (added to what you owe him and to the sale's to-dos). 3 run rows synced. WRAP: Wrap (prepped by Claude): Done today: Byron phone screen, Ashanti interview, Barron sync with Tory, G5 Miva one-product test, PPC Ad Review, metrics, team check-in; you sent Andrew and Hayden the Barron content-check emails (in Sent Items 3:43 PM). Still open: Maneesha phone screen block (you told the team you're not moving forward), hiring decision, Andrew sync, PVC Brackets review, Bug Herds (see ho-blk-n17-13), Cases, Advaning promo prep. New since 3:12: Daniel replied on 5 Black Friday TEST emails (colors, pictures/products, buttons, a better medallions picture; one email came twice); Sam and you are mid-way on the Van Dyke's pricing sheet; Andrew's 7-page re-index ask (tw92) is still open. Tomorrow first 3: 1) Black Friday offer: Ethan's yes and the sale details to Tory (due Wed) and Daniel's test-email fixes; 2) Advaning promo pricing (starts Sun 11/23), the day's focus; 3) Merchant Center beam test 2-week check (abt-02). Calendar Wed: Product Category Group Meetings 9:30 to 12:00 (tentative); the Leadership and Product Launch Quality meetings are canceled.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "17:15",
+     "text": "Hourly 5:12: Teams 1 FYI (Daniel: NetSuite never got the newer items on Sam's pricing sheet; you'll update NetSuite from it when done), no new asks. Check-in: Hayden no reply today. Hiring: no new candidate mail. Auto: nothing to take. 2 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    }
+   ],
+   "inbox": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJoyJUdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "subject": "Inbox triage — Tuesday, Nov 17",
+    "counts": {
+     "people": 12,
+     "other": 4,
+     "waiting": 4,
+     "fyi": 15,
+     "low": 55,
+     "drafts": 0
+    },
+    "people": [
+     {
+      "name": "Daniel M.",
+      "taskIds": [
+       "in1020-3"
+      ]
+     },
+     {
+      "name": "Ethan S.",
+      "taskIds": [
+       "in1112-1",
+       "in1103-2",
+       "in1020-4"
+      ]
+     },
+     {
+      "name": "Rob S.",
+      "taskIds": []
+     },
+     {
+      "name": "Tory K.",
+      "taskIds": [
+       "in1117-2",
+       "in1026-2"
+      ]
+     },
+     {
+      "name": "Sam P.",
+      "taskIds": []
+     }
+    ],
+    "other": [
+     "in1117-3",
+     "in1117-4"
+    ],
+    "meetings": [],
+    "recap": {
+     "found": false
+    },
+    "waiting": [
+     {
+      "who": "Procurement",
+      "what": "SteelTek French Cleat MAP and Big Box pricing (Lauren updated the list and online prices)",
+      "since": "2026-10-30",
+      "mail": {
+       "uri": "mail:///messages/AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU_Hcc2AAAAAAEMAABCgVnAZCBUTa752dU_Hcc2AAJT6hIsAAA%3D",
+       "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJT6hIsAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+       "subject": "RE: SteelTek Shutter French Cleat Bracket Kit Clarity",
+       "from": "Ethan Sellek",
+       "on": "2026-10-28T17:00:16Z"
+      }
+     },
+     {
+      "who": "Procurement",
+      "what": "Your Oct 29 and Nov 5 requests: kick plate thickness, descriptions, pack sizes",
+      "since": "2026-10-30",
+      "mail": {
+       "uri": "mail:///messages/AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU_Hcc2AAAAAAEJAABCgVnAZCBUTa752dU_Hcc2AAJT5gj3AAA%3D",
+       "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEJAABCgVnAZCBUTa752dU%2BHcc2AAJT5gj3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+       "subject": "Add \"Faux Metal\" to the beam strap titles (BugHerd #4549)",
+       "from": "Brody Simpson",
+       "on": "2026-10-29T16:16:19Z"
+      }
+     },
+     {
+      "who": "Procurement",
+      "what": "Pearl Mantels shelves and surrounds on AD for fireplace season",
+      "since": "2026-11-06"
+     },
+     {
+      "who": "Daniel M.",
+      "what": "Whether Simon's weight calculator is right for the Heritage U-beams",
+      "since": "2026-11-11"
+     }
+    ],
+    "fyi": [
+     "Ashanti's interview moved to today 12:00 (she didn't come Monday at 10). The calendar invite is updated, but the email you sent her said Monday 10 AM, so make sure she knows it's today.",
+     "\"Offer out\" got ticked yesterday when the Ashanti debrief block was ticked, but no offer went out. Re-open it if you want it tracked.",
+     "Regina: you passed after Monday's call. Lybah and Daniela still need the Handshake phone-screen message.",
+     "BugHerd #9080: BMSTRF03X144TRBL is cheaper on Ekena than on the e-com sites; Tory says the NetSuite List Price is too low. Your call on who fixes it.",
+     "Case 0982536 (CW Ohio, drawing clarification, Home Depot order) is assigned to you; the Cases job adds it.",
+     "Barron: Robert says the deal is funded and Daniel takes point; Barron Designs was featured on HGTV's Fixer to Fabulous.",
+     "Hayden's Strety check-in: $84,966 total growth (Siding $41,289, Decorative $18,995, Wall Accents $13,323, Ceiling $11,359).",
+     "Your Nov 13 draft to Maneesha is still in Drafts (the confirmation already went out Monday); delete it."
+    ]
+   },
+   "pulse": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJoyJUbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "label": "Mon vs last Mon. Proxy from order confirmations; NetSuite is the source of truth.",
+    "orders": 428,
+    "dollars": 246677.02,
+    "ordersPrev": 421,
+    "dollarsPrev": 270089,
+    "ordersPct": 2,
+    "dollarsPct": -9,
+    "sites": [
+     {
+      "name": "AD",
+      "orders": 340,
+      "dollars": 195020.47,
+      "pct": -18
+     },
+     {
+      "name": "Ekena",
+      "orders": 40,
+      "dollars": 27803.65,
+      "pct": 27
+     },
+     {
+      "name": "Millwork.com",
+      "orders": 43,
+      "dollars": 22788.92,
+      "pct": 150
+     },
+     {
+      "name": "HomeOver",
+      "orders": 3,
+      "dollars": 978.28,
+      "pct": 26
+     },
+     {
+      "name": "FauxBeams",
+      "orders": 2,
+      "dollars": 85.7,
+      "note": "$96 last wk"
+     }
+    ],
+    "flags": [
+     "Largest: AD 1763509, $13,860: 4 mahogany 12\" x 8' tapered columns with Tuscan base and capital.",
+     "Largest: AD 1763314, $12,569: Timberthane rough cedar 14\" column wraps.",
+     "Largest: Millwork.com 1302403022, $6,214: TrueCraft PVC gable vents.",
+     "AD dollars -18% on about the same orders (340 vs 337): smaller orders; last Mon had a $14K order.",
+     "2 $0 sample orders; 3 confirmations for older orders ($289) may double count."
+    ],
+    "week": {
+     "found": true,
+     "label": "Week to date",
+     "start": "2026-11-16",
+     "end": "2026-11-16",
+     "orders": 428,
+     "dollars": 246677.02,
+     "cmpOrders": 421,
+     "cmpDollars": 270089.45,
+     "days": "1/1",
+     "partial": false,
+     "sites": [
+      {
+       "name": "AD",
+       "orders": 340,
+       "dollars": 195020.47
+      },
+      {
+       "name": "Millwork.com",
+       "orders": 43,
+       "dollars": 22788.92
+      },
+      {
+       "name": "Ekena",
+       "orders": 40,
+       "dollars": 27803.65
+      },
+      {
+       "name": "HomeOver",
+       "orders": 3,
+       "dollars": 978.28
+      },
+      {
+       "name": "FauxBeams",
+       "orders": 2,
+       "dollars": 85.7
+      },
+      {
+       "name": "Other",
+       "orders": 0,
+       "dollars": 0
+      }
+     ]
+    }
+   }
   }
  },
  "ops": {
@@ -17536,6 +18018,148 @@
      "what": "Leadership-approved new FAM lead time ranges attached.",
      "on": "2026-11-24T08:02:07Z",
      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJs692eAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "asOf": "2026-11-27T21:25:00Z",
+   "since": "2026-11-26",
+   "cases": 17,
+   "pricing": [
+    {
+     "name": "Item Group List Prices",
+     "what": "Grouped List Price on item groups doesn't match component price sums (search 11921).",
+     "on": "2026-11-27T17:00:46Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVky2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ],
+   "alerts": [
+    {
+     "name": "E-Commerce Alert: Kit Item w/ No Location",
+     "kind": "fix",
+     "what": "Kit items with no location (attached search results).",
+     "on": "2026-11-27T08:00:12Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkyoAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Lead: Products Without Marketing Category",
+     "kind": "fix",
+     "what": "Products without a Marketing Category; report capped at the limit, so the full saved search is needed.",
+     "on": "2026-11-27T08:03:24Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkypAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Parent Item with Default Variant SKU Updates",
+     "kind": "fix",
+     "what": "Parent items whose default variant SKU needs updating.",
+     "on": "2026-11-27T08:43:15Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkyqAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce: Children without Parents",
+     "kind": "fyi",
+     "what": "Child items with no parent (GURU card).",
+     "on": "2026-11-27T08:46:34Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkyrAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "Daily Backorder List",
+     "kind": "fyi",
+     "what": "Low-inventory and backordered items.",
+     "on": "2026-11-27T09:14:10Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkysAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "asOf": "2026-11-30T18:30:00Z",
+   "since": "2026-11-27",
+   "cases": 20,
+   "pricing": [
+    {
+     "name": "Item Group List Prices",
+     "what": "Grouped List Price on item groups doesn't match component price sums (search 11921).",
+     "on": "2026-11-30T17:01:00Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVk0KAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ],
+   "alerts": [
+    {
+     "name": "E-Commerce Alert: Kit Item w/ No Location",
+     "kind": "fix",
+     "what": "Kit items with no location (attached search results).",
+     "on": "2026-11-30T08:00:57Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzjAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Lead: Products Without Marketing Category",
+     "kind": "fix",
+     "what": "Products without a Marketing Category; report capped at the limit, so the full saved search is needed.",
+     "on": "2026-11-30T08:02:48Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzkAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Parent Item with Default Variant SKU Updates",
+     "kind": "fix",
+     "what": "Parent items whose default variant SKU changed (attached search results).",
+     "on": "2026-11-30T08:35:02Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzlAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Inaccurate AD Items",
+     "kind": "fix",
+     "what": "Active items marked onDepot in NetSuite but missing in AD Miva, and the reverse (attached CSVs).",
+     "on": "2026-11-30T15:01:26Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzzAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Missing Miva.PCI Category Images",
+     "kind": "fix",
+     "what": "Categories missing a Category Image in Miva PCI admin (attached).",
+     "on": "2026-11-30T16:00:06Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkz5AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Inaccurate Miva PCI Items",
+     "kind": "fix",
+     "what": "Active items marked onMiva in NetSuite but missing in Miva PCI, and the reverse.",
+     "on": "2026-11-30T16:02:33Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkz7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Inaccurate EkenaMillwork Items",
+     "kind": "fix",
+     "what": "Active items marked onEkenaMiva in NetSuite but missing in Miva Ekena, and the reverse.",
+     "on": "2026-11-30T16:02:38Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkz8AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce: Children without Parents",
+     "kind": "fyi",
+     "what": "Child items with no parent; see the Guru card.",
+     "on": "2026-11-30T08:38:04Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzmAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "Daily Backorder List",
+     "kind": "fyi",
+     "what": "Low-inventory and backordered items.",
+     "on": "2026-11-30T09:15:51Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkznAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "FAM Lead Times (Past 7 Days)",
+     "kind": "fyi",
+     "what": "FAM average lead time on orders shipped in the past 7 days.",
+     "on": "2026-11-29T15:45:16Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkzWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "AD Category Images Check",
+     "kind": "fyi",
+     "what": "6 of 700 active AD categories are missing image records.",
+     "on": "2026-11-30T15:05:04Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkz0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
     }
    ]
   }
