@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "status": "ready",
+  "status": "held",
   "source": "search 14260 live pull",
   "total": 11059,
   "files": [
@@ -8,13 +8,24 @@
       "name": "2026-12-04-live Assembly-Bill of Materials.csv",
       "recordType": "Assembly/Bill of Materials",
       "rows": 11051,
-      "sha256": "e29e35a0f092ec3ec3554fbe0030803dc86c3d61509acbecd276cb4ee1911293"
+      "sha256": "a06555be397f626666385289901f6c89b9bc56be0ff0494bf1e4298208a8d071",
+      "status": "held",
+      "note": "11,051 rows over the 5,000-row standing limit; OVER_LIMIT card act-mc-2026-12-04-live-assembly-mc-import waits for Brody"
     },
     {
       "name": "2026-12-04-live Inventory Item.csv",
       "recordType": "Inventory Item",
       "rows": 6,
-      "sha256": "6c9f4980718846f43433acbb449c43e9580940439e0aef49f561a213bf3ca184"
+      "sha256": "29f70616b30cd5eedf3ed43ddcb1276b7f6953769d984c2755f7d81f3799765f",
+      "status": "imported",
+      "imported": {
+        "job": "direct record edits (30 rows or fewer rule)",
+        "processed": 5,
+        "updated": 5,
+        "errors": 0,
+        "held": 1,
+        "at": "2026-12-04T14:58:00Z"
+      }
     }
   ],
   "needsReview": [
@@ -28,5 +39,6 @@
       "name": "SAMPLE-MLDWWM108_RG",
       "productCategory": "Samples - Moulding"
     }
-  ]
+  ],
+  "note": "Inventory Item: 5 filled, 1 guessed row held; Assembly file held over limit. 14260: 11,059 -> 11,054."
 }
