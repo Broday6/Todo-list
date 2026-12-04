@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "status": "ready",
+  "source": "search 14260 live pull",
+  "total": 11059,
+  "files": [
+    {
+      "name": "2026-12-04-live Assembly-Bill of Materials.csv",
+      "recordType": "Assembly/Bill of Materials",
+      "rows": 11051,
+      "sha256": "e29e35a0f092ec3ec3554fbe0030803dc86c3d61509acbecd276cb4ee1911293"
+    },
+    {
+      "name": "2026-12-04-live Inventory Item.csv",
+      "recordType": "Inventory Item",
+      "rows": 6,
+      "sha256": "6c9f4980718846f43433acbb449c43e9580940439e0aef49f561a213bf3ca184"
+    }
+  ],
+  "needsReview": [
+    {
+      "internalId": "3771897",
+      "name": "SAMPLE-MLDWWM106_RG",
+      "productCategory": "Samples - Moulding"
+    },
+    {
+      "internalId": "3771902",
+      "name": "SAMPLE-MLDWWM108_RG",
+      "productCategory": "Samples - Moulding"
+    }
+  ]
+}
