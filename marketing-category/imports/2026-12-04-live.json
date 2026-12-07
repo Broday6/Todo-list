@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "status": "held",
+  "status": "superseded",
   "source": "search 14260 live pull",
   "total": 11059,
   "files": [
@@ -9,8 +9,8 @@
       "recordType": "Assembly/Bill of Materials",
       "rows": 11051,
       "sha256": "a06555be397f626666385289901f6c89b9bc56be0ff0494bf1e4298208a8d071",
-      "status": "held",
-      "note": "11,051 rows over the 5,000-row standing limit; OVER_LIMIT card act-mc-2026-12-04-live-assembly-mc-import waits for Brody"
+      "status": "superseded",
+      "note": "Covered by Brody's Dec 7 11:15 import; 14260 now 0"
     },
     {
       "name": "2026-12-04-live Inventory Item.csv",
@@ -40,5 +40,5 @@
       "productCategory": "Samples - Moulding"
     }
   ],
-  "note": "Inventory Item: 5 filled, 1 guessed row held; Assembly file held over limit. 14260: 11,059 -> 11,054."
+  "note": "Replaced by Brody's own import mktcat-2026-12-07-assembly-11053.csv (Dec 7 11:15, 11,053 of 11,053, 0 errors); search 14260 Total 0 at 12:15 Dec 7."
 }
