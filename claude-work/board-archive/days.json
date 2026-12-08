@@ -1,6 +1,6 @@
 {
  "note": "Days archived from Brody's board. Each entry is the day exactly as it was on the board.",
- "cut": "2026-11-23",
+ "cut": "2026-11-24",
  "days": {
   "2026-09-02": {
    "blocks": [
@@ -16521,6 +16521,484 @@
      ]
     }
    }
+  },
+  "2026-11-23": {
+   "blocks": [
+    {
+     "id": "n23-1",
+     "start": "08:00",
+     "end": "08:20",
+     "title": "Catch up: read This week",
+     "sub": "Setup day. The This week tab has what happened Friday and over the weekend, what's time-sensitive, hiring, and the big projects. Read it top to bottom first.",
+     "done": true
+    },
+    {
+     "id": "n23-2",
+     "start": "08:20",
+     "end": "08:45",
+     "title": "Inbox: time-sensitive replies",
+     "sub": "18 to-dos from key people (2 new: Tory's Black Friday/MAP question and Sam's Noralco portal check), 8 other actions, 0 drafts. Hayden also asked Friday if you still need him updating Barron. The 9:00 check-in goes from your PC.",
+     "done": true,
+     "links": [
+      {
+       "label": "Email: Inbox triage, Nov 23",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJs691EAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ]
+    },
+    {
+     "id": "n23-3",
+     "start": "08:45",
+     "end": "09:00",
+     "title": "Last week's numbers",
+     "sub": "Last week $1,209,453 (2,119 orders); no comparison yet. Fri–Sun $323,978, -10%. HomeOver only 6 orders vs 13. Details in the Sales tab.",
+     "done": true,
+     "links": [
+      {
+       "label": "Email: Sales pulse, Nov 23",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJs691BAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ]
+    },
+    {
+     "id": "n23-4",
+     "start": "09:00",
+     "end": "10:00",
+     "title": "Barron: upload the first items and send Tory the SKU list",
+     "sub": "Top priority until Dec 2; carried since Thursday. Paul and Milan need real SKUs to test search and product pages. Keep Barron's copy and URLs. Ask Ethan if the image hold is lifted.",
+     "done": true,
+     "taskIds": [],
+     "top": true
+    },
+    {
+     "id": "n23-5",
+     "start": "10:00",
+     "end": "10:30",
+     "title": "Clash: BigCommerce call and Hayden's 1:1",
+     "sub": "Both are at 10:00. The BigCommerce call (Gong link, tentative) decides whether the Barron and AZ Faux BigCommerce stores and Feedonomics get cancelled. Hayden's is the first new-format 1:1 (top 3 competitors). Pick one and move the other. Prep: you owe Hayden: decide whether to revamp faux stone or fretwork first; give him your thoughts on the Q4 proposal; Hayden owes you: the asset showing the product's real backside (03-4214983); vinyl siding color-picking assets.",
+     "done": true,
+     "meeting": true
+    },
+    {
+     "id": "n23-6",
+     "start": "10:30",
+     "end": "11:15",
+     "title": "Black Friday: Hayden's 4 TEST email fixes and Tory's MAP question",
+     "sub": "First sale email goes Wed 11/25 (Ethan is OK starting Wednesday). Fix the ceiling ring image and the 3 links, then answer Tory: old-way sale, and were the MAP holiday windows set up?",
+     "done": true,
+     "taskIds": [],
+     "top": true
+    },
+    {
+     "id": "n23-7",
+     "start": "11:15",
+     "end": "12:00",
+     "title": "Set the week: projects",
+     "sub": "Go through Big projects on This week. Confirm this week's steps for Barron, Black Friday and hiring; re-date the overdue G5 items; decide what Thanksgiving week can drop.",
+     "done": true
+    },
+    {
+     "id": "pp1123-1",
+     "start": "12:00",
+     "end": "12:20",
+     "title": "Promo prep: Advaning Black Friday & Cyber Monday promo",
+     "sub": "Starts Nov 23. Left to do: Set up the promo pricing (Advaning asked); Confirm setup with Advaning. Write the emails from the Promotions tab.",
+     "done": true,
+     "taskIds": []
+    },
+    {
+     "id": "n23-8",
+     "start": "12:45",
+     "end": "13:45",
+     "title": "Hiring: new applicants",
+     "sub": "About 14 new Indeed applicants over the weekend; one asked for an update. Handshake is signed out in the PC's Chrome: sign in once so the daily check runs.",
+     "done": true,
+     "taskIds": [
+      "w1"
+     ],
+     "top": true
+    },
+    {
+     "id": "n23-9",
+     "start": "13:45",
+     "end": "14:10",
+     "title": "Athos paused the AD feed: confirm or hand to Tory",
+     "sub": "Still paused since Nov 20 (over 25% product drop); also failures on the Miva and MyHomeSupply feeds.",
+     "done": true,
+     "taskIds": []
+    },
+    {
+     "id": "n23-10",
+     "start": "14:10",
+     "end": "14:40",
+     "title": "Approvals: Marketing categories (10,000 rows)",
+     "sub": "The import is built and waits for your OK.",
+     "done": true,
+     "taskIds": []
+    },
+    {
+     "id": "n23-11",
+     "start": "14:40",
+     "end": "15:10",
+     "title": "Review the PVC Brackets descriptions and category page",
+     "sub": "Pushed 4 times. Do it today, hand it to Claude, or drop it. Ethan has waited since Nov 11. Copy is drafted in the repo; one question: do they ship primed or unfinished? Ryan says unfinished.",
+     "done": false,
+     "taskIds": [
+      "in1112-1"
+     ]
+    },
+    {
+     "id": "n23-12",
+     "start": "15:10",
+     "end": "15:30",
+     "title": "Cases — complete 10",
+     "sub": "Daily · 20 min. 14 open from search 16559, oldest first: 0981370, 0981677, 0981981, 0982016, 0982436, 0982447, 0982829, 0982996, 0983219, 0983380, 0983398, 0983595, 0983573, 0983897. Details on the Cases tab.",
+     "done": false
+    },
+    {
+     "id": "n23-13",
+     "start": "15:30",
+     "end": "16:10",
+     "title": "Clean up the board",
+     "sub": "About 35 old block and hand-off tasks from Nov 10–20, 7 hiring summary copies, 6 \"Scheduled tasks need you\" items, and Thursday's 4 PC run tasks are still open. Tick what's done so the week starts clean.",
+     "done": false
+    },
+    {
+     "id": "n23-14",
+     "start": "16:10",
+     "end": "16:40",
+     "title": "Small asks",
+     "sub": "ARR100TRWR06 finish on AD (gloss vs textured), Ryan's missing moulding drawing MLDW00X01WM881, Sam's Noralco vendor portal check.",
+     "done": false,
+     "taskIds": [
+      "in1119-5",
+      "in1123-3",
+      "in1123-2"
+     ]
+    },
+    {
+     "id": "n23-15",
+     "start": "16:40",
+     "end": "17:00",
+     "title": "Wrap",
+     "sub": "Log what got done. Bug Herds and Strety are trimmed today for the setup day. Tomorrow: PPC Ad Review 11:00, Andrew sync 2:00 (tentative); Daniel is at Quitman all day.",
+     "done": false
+    }
+   ],
+   "log": [
+    {
+     "t": "07:45",
+     "kind": "claude",
+     "by": "Claude",
+     "text": "Hourly 7:12: Teams nothing new. Cases & BugHerd check: 0 new cases (13 open), 1 pricing (Item Group List Prices, covered by pr1113-1), 6 fix alerts, 5 FYI; BugHerd 0 new, 0 comments, 0 moves. Hiring: 0 replies, 8 new Indeed applicants added (resumes not read), hire1123 replaces hire1120. Auto: Monday G5 check created and sent to the PC, 2 run rows synced. Plan top-up: Hayden 1:1 prep added, Promo prep for Advaning at 12:00. Trim archived Nov 6. Missed-mail sweep: 1 added (Ethan's Christmas party RSVP, 114 read)."
+    },
+    {
+     "t": "08:22",
+     "text": "Hourly 8:12: Teams nothing new. Check-in: Ethan's Christmas party RSVP saved as a draft (assumes yes plus a guest), no meetings to add, no Handshake mail. Hiring: no new replies. Auto: nothing to take, 5 run rows synced. Expired the old Marketing Portal sign-in card.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "09:22",
+     "kind": "claude",
+     "by": "Claude",
+     "text": "Hourly 9:12: Teams 1 new ask (Noah Kratz: when the Black Friday sale will be on the website). Daily check-in posted by the PC at 9:13, no replies yet. Hiring: no new applicant mail. Auto: nothing to take, 3 run rows synced."
+    },
+    {
+     "t": "11:25",
+     "kind": "claude",
+     "by": "Claude",
+     "text": "Hourly 11:12: Teams 1 new ask (Andrew: OK to upload the Turncraft Porch Posts to Ekena?), 2 FYIs. Check-in replies: Lauren (portal won't load), Andrew; Hayden none yet. Hiring: 3 new Indeed applicants (Daniel Alvarez, Christopher Becker, Joselin Mathew), no replies. Ads: weekly audit blocked at the portal login; sign-in card added. Check-in: no meetings to add, no drafts needed. Auto: nothing to take, 1 run row synced."
+    },
+    {
+     "t": "11:25",
+     "text": "Finished: Catch up: read This week",
+     "kind": "auto",
+     "ref": "n23-1"
+    },
+    {
+     "t": "12:16",
+     "text": "Hourly 12:12: Teams 1 FYI (Daniel, reps using it in follow-ups, mass email to open opps); Cases & BugHerd: 1 new case 0983897 Builder's Edge (14 open), 5 fix alerts refreshed, BugHerd 0; hiring: 5 moved to Asked after your screening emails, 1 new applicant (Elena Aguilar); auto had nothing to take, 4 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Inbox: time-sensitive replies",
+     "kind": "auto",
+     "ref": "n23-2"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Last week's numbers",
+     "kind": "auto",
+     "ref": "n23-3"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Barron: upload the first items and send Tory the SKU list",
+     "kind": "auto",
+     "ref": "n23-4"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Black Friday: Hayden's 4 TEST email fixes and Tory's MAP question",
+     "kind": "auto",
+     "ref": "n23-6"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Set the week: projects",
+     "kind": "auto",
+     "ref": "n23-7"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Promo prep: Advaning Black Friday & Cyber Monday promo",
+     "kind": "auto",
+     "ref": "pp1123-1"
+    },
+    {
+     "t": "12:48",
+     "text": "Finished: Hiring: new applicants",
+     "kind": "auto",
+     "ref": "n23-8"
+    },
+    {
+     "t": "13:24",
+     "text": "Hourly 1:12: Teams 3 new (Andrew asks if the team can download the Claude desktop app; Daniel wants the Group 3 faux stone calls tomorrow morning; Garrett booked Lauryn's phone interview today 2:30). Auto: case 0983897 proposed fix written, Go card plus a draft to Lauren. Hiring: Lauryn Lozano to Phone screen. Team refresh: 9 new asks; Promotions: 1 new email, 3 to-dos on the Black Friday sale. 5 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "13:50",
+     "text": "Finished: Athos paused the AD feed: confirm or hand to Tory",
+     "kind": "auto",
+     "ref": "n23-9"
+    },
+    {
+     "t": "13:50",
+     "text": "Finished: Approvals: Marketing categories (10,000 rows)",
+     "kind": "auto",
+     "ref": "n23-10"
+    },
+    {
+     "t": "16:30",
+     "text": "Wrap prep (4:12): 10 of 15 plan blocks ticked and 10 tasks closed today (Barron items uploaded and SKUs to Tory, Black Friday TEST fixes and Tory's MAP answer, Athos feed, Marketing categories OK, hiring screens sent). Still open: PVC Brackets descriptions (in1112-1), Cases (10), Clean up the board, Small asks (ARR100TRWR06 finish, MLDW00X01WM881 drawing, Noralco portal). New this afternoon: Lauryn Lozano in person next (see hire1123), Aly Shaw replied on Indeed (see hire1123), Melissa wants URLs for Wall Accent and wainscot categories (email to you and Hayden), AP's new Bill Price Needs Review list for tomorrow's vendor payments (see pr1118-1), Andrew asked if his TailorGrain image key works. Tomorrow's first 3: Barron specs, prices and key pages; Black Friday email fixes final before Wed's first send; set Lauryn's in-person time. Meetings: 11:00 PPC Ad Review, 2:00 Andrew sync (tentative); Daniel at Quitman.",
+     "kind": "claude",
+     "by": "Claude",
+     "ref": "ho-blk-n23-15"
+    },
+    {
+     "t": "16:30",
+     "text": "Hourly 4:12: Teams 1 ask (Garrett: Lauryn Lozano in person next, linked to hire1123) and 1 mention (Andrew: does his TailorGrain image key work?). Hiring: Aly Shaw replied (B, your call), Kayla Robertson applied. Auto: Wrap prepped. Team refresh: 1 new ask (Andrew); Promotions: nothing new. 3 run rows synced.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "17:20",
+     "text": "Hourly 5:12: Teams nothing new; no new applicant replies or stage emails; Auto: nothing to take; 1 run row synced.",
+     "kind": "claude",
+     "by": "Claude"
+    }
+   ],
+   "inbox": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJs691EAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "subject": "Inbox triage — Monday, Nov 23",
+    "counts": {
+     "people": 18,
+     "other": 8,
+     "waiting": 4,
+     "fyi": 21,
+     "low": 78,
+     "drafts": 0
+    },
+    "people": [
+     {
+      "name": "Daniel M.",
+      "taskIds": [
+       "in1119-2",
+       "in1118-2",
+       "in1118-4"
+      ]
+     },
+     {
+      "name": "Ethan S.",
+      "taskIds": [
+       "in1112-1",
+       "in1103-2"
+      ]
+     },
+     {
+      "name": "Rob S.",
+      "taskIds": []
+     },
+     {
+      "name": "Tory K.",
+      "taskIds": []
+     },
+     {
+      "name": "Sam P.",
+      "taskIds": [
+       "in1123-2"
+      ]
+     }
+    ],
+    "other": [
+     "in1123-3",
+     "in1120-3",
+     "in1119-5",
+     "in1119-6",
+     "in1119-7",
+     "in1119-8"
+    ],
+    "meetings": [],
+    "recap": {
+     "found": false
+    },
+    "waiting": [
+     {
+      "who": "Procurement",
+      "what": "SteelTek French Cleat MAP and Big Box pricing (Lauren updated the list and online prices)",
+      "since": "2026-10-30",
+      "mail": {
+       "uri": "mail:///messages/AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU_Hcc2AAAAAAEMAABCgVnAZCBUTa752dU_Hcc2AAJT6hIsAAA%3D",
+       "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJT6hIsAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+       "subject": "RE: SteelTek Shutter French Cleat Bracket Kit Clarity",
+       "from": "Ethan Sellek",
+       "on": "2026-10-28T17:00:16Z"
+      }
+     },
+     {
+      "who": "Procurement",
+      "what": "Your Oct 29 and Nov 5 requests: kick plate thickness, descriptions, pack sizes",
+      "since": "2026-10-30",
+      "mail": {
+       "uri": "mail:///messages/AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU_Hcc2AAAAAAEJAABCgVnAZCBUTa752dU_Hcc2AAJT5gj3AAA%3D",
+       "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEJAABCgVnAZCBUTa752dU%2BHcc2AAJT5gj3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+       "subject": "Add \"Faux Metal\" to the beam strap titles (BugHerd #4549)",
+       "from": "Brody Simpson",
+       "on": "2026-10-29T16:16:19Z"
+      }
+     },
+     {
+      "who": "Procurement",
+      "what": "Pearl Mantels shelves and surrounds on AD for fireplace season",
+      "since": "2026-11-06"
+     },
+     {
+      "who": "Daniel M.",
+      "what": "Whether Simon's weight calculator is right for the Heritage U-beams",
+      "since": "2026-11-11"
+     }
+    ],
+    "fyi": [
+     "BigCommerce call time is settled: Tory set Mon 10:00 and Christopher Luca sent the invite. It clashes with Hayden's 1:1.",
+     "BigCommerce: the Barron and AZ Faux stores and Feedonomics are active; Tory asked to delay cancelling until after today's call. Contract assumption papers are coming.",
+     "Ethan: the faux stone panels list is the next project after the Barron push. He's OK starting the sale Wednesday.",
+     "Cody: the \"Primed Tan\" title change (11,888 items) is uploading.",
+     "Zonos is circling back; Daniel says Q1 is a good time to follow up.",
+     "Alex added a cache-clearing header for the vendor portal splash page issue.",
+     "Daniel is in late today; Tue he's at Quitman all day, Thu at Clarksville.",
+     "No meeting recap came Friday. Reminder: Daniel's Barron Gmail email still has a plain-text password."
+    ]
+   },
+   "pulse": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJs691BAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "label": "Fri–Sun vs last Fri–Sun. Proxy from order confirmations; NetSuite is the source of truth.",
+    "orders": 644,
+    "dollars": 323978.04,
+    "ordersPrev": 772,
+    "dollarsPrev": 361170,
+    "ordersPct": -17,
+    "dollarsPct": -10,
+    "sites": [
+     {
+      "name": "AD",
+      "orders": 518,
+      "dollars": 260087.73,
+      "pct": -11
+     },
+     {
+      "name": "Ekena",
+      "orders": 56,
+      "dollars": 39232.89,
+      "pct": 45
+     },
+     {
+      "name": "Millwork.com",
+      "orders": 61,
+      "dollars": 22196.96,
+      "pct": -44
+     },
+     {
+      "name": "HomeOver",
+      "orders": 6,
+      "dollars": 895.26,
+      "pct": -64
+     },
+     {
+      "name": "FauxBeams",
+      "orders": 3,
+      "dollars": 1565.2,
+      "note": "$1,133 last wk"
+     }
+    ],
+    "flags": [
+     "By day: Fri $141,021 (-13%), Sat $75,240 (-34%), Sun $107,718 (+29%).",
+     "Largest: Ekena 2101338998, $12,788: faux wood beams and a mantel.",
+     "Largest: AD 1765496, $9,596: 11 Timberthane sandblasted U-beams and a mantel.",
+     "Largest: AD 1765725, $9,559: Rosetta crown, panel moulding, chair rail, baseboard and casing.",
+     "HomeOver: 6 orders vs 13 last week. Check the store.",
+     "4 $0 sample orders; 5 confirmations for older orders ($6,723) may double count. PacificColumns, BuyManufacturers and MyHomeSupply again returned no emails."
+    ],
+    "week": {
+     "found": true,
+     "label": "Last week",
+     "start": "2026-11-16",
+     "end": "2026-11-22",
+     "orders": 2119,
+     "dollars": 1209452.76,
+     "cmpOrders": null,
+     "cmpDollars": null,
+     "days": "7/7",
+     "partial": false,
+     "sites": [
+      {
+       "name": "AD",
+       "orders": 1695,
+       "dollars": 1007480.63
+      },
+      {
+       "name": "Millwork.com",
+       "orders": 179,
+       "dollars": 87309.75
+      },
+      {
+       "name": "Ekena",
+       "orders": 210,
+       "dollars": 107118.99
+      },
+      {
+       "name": "HomeOver",
+       "orders": 26,
+       "dollars": 5740.99
+      },
+      {
+       "name": "FauxBeams",
+       "orders": 9,
+       "dollars": 1802.4
+      },
+      {
+       "name": "Other",
+       "orders": 0,
+       "dollars": 0
+      }
+     ]
+    }
+   }
   }
  },
  "ops": {
@@ -19725,6 +20203,70 @@
      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSd1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
     }
    ]
+  },
+  "2026-12-03": {
+   "asOf": "2026-12-03T21:25:00Z",
+   "since": "2026-12-02",
+   "cases": 27,
+   "pricing": [
+    {
+     "name": "Bill Price Needs Review",
+     "what": "AP's Dec 1 list of bills needing a price review (CW and Alpha on separate tabs); asks to look into the Mid-America and New Cal Metal bills.",
+     "on": "2026-12-01T23:46:24Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzmb90AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "Item Group List Prices",
+     "what": "Grouped List Price on item groups doesn't match component price sums (search 11921).",
+     "on": "2026-12-02T17:00:54Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSeWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ],
+   "alerts": [
+    {
+     "name": "E-Commerce Alert: Parent Item with Default Variant SKU Updates",
+     "kind": "fix",
+     "what": "Parent items whose default variant SKU changed (Dec 3 run).",
+     "on": "2026-12-03T08:40:12Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSe%2FAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Alert: Kit Item w/ No Location",
+     "kind": "fix",
+     "what": "Kit items with no location (Dec 3 run).",
+     "on": "2026-12-03T08:00:13Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSe%2BAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "Athos Commerce - Indexing Error",
+     "kind": "fix",
+     "what": "AD feed indexing paused: product count dropped more than 25%; Athos asks to confirm (Tory owns back-end errors).",
+     "on": "2026-12-02T19:57:00Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSejAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce Lead: Products Without Marketing Category",
+     "kind": "fix",
+     "what": "Products without a Marketing Category; report capped at the limit, so the full saved search is needed.",
+     "on": "2026-12-01T08:03:12Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVk1XAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "E-Commerce: Children without Parents",
+     "kind": "fyi",
+     "what": "Child items with no parent; see the GURU card (Dec 3 run).",
+     "on": "2026-12-03T08:43:53Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSfAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+     "name": "Daily Backorder List",
+     "kind": "fyi",
+     "what": "Inventory items low or on backorder, incl. assemblies with a low component (attached).",
+     "on": "2026-12-02T09:15:44Z",
+     "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSd2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+   ],
+   "day": "2026-12-03"
   }
  }
 }
