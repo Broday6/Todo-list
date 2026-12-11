@@ -1,6 +1,6 @@
 {
  "note": "Days archived from Brody's board. Each entry is the day exactly as it was on the board.",
- "cut": "2026-11-26",
+ "cut": "2026-11-27",
  "days": {
   "2026-09-02": {
    "blocks": [
@@ -17830,6 +17830,403 @@
        "name": "FauxBeams",
        "orders": 1,
        "dollars": 39.08
+      },
+      {
+       "name": "Other",
+       "orders": 0,
+       "dollars": 0
+      }
+     ]
+    }
+   }
+  },
+  "2026-11-26": {
+   "blocks": [
+    {
+     "id": "n26-1",
+     "start": "08:00",
+     "end": "08:20",
+     "title": "Check and respond to emails",
+     "sub": "Thanksgiving. If you're off today, nothing below is urgent. 15 to-dos from key people (1 new: Ethan's manufacturer switch, which you said is Monday), 8 other actions.",
+     "done": false,
+     "links": [
+      {
+       "label": "Email: Inbox triage, Nov 26",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkySAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ]
+    },
+    {
+     "id": "n26-2",
+     "start": "08:20",
+     "end": "08:40",
+     "title": "Review daily metrics & KPIs",
+     "sub": "Wed $124,095 (247 orders), -45% vs last Wed, the day before Thanksgiving. Week to date -27%.",
+     "done": false,
+     "links": [
+      {
+       "label": "Email: Sales pulse, Nov 26",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkyRAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ]
+    },
+    {
+     "id": "n26-3",
+     "start": "08:40",
+     "end": "09:00",
+     "title": "Team check-in",
+     "sub": "Daily · 20 min. The check-in goes from your PC.",
+     "done": false
+    },
+    {
+     "id": "n26-4",
+     "start": "09:00",
+     "end": "10:30",
+     "title": "Barron: check the live store",
+     "sub": "Top priority until Dec 2. Both Barron domains now point to Miva: click through the key pages and builders (Ekena price x1.04 on beams and mantels). The manufacturer switch is set for Monday.",
+     "done": false,
+     "taskIds": [
+      "br1117-6",
+      "in1126-1"
+     ],
+     "top": true
+    },
+    {
+     "id": "n26-5",
+     "start": "10:30",
+     "end": "11:00",
+     "title": "Hiring: send the Teams invites",
+     "sub": "Applicants confirmed Mon Nov 30 and Wed Dec 2, 1:00 PM; others replied OK. Drop the extra Dec 2 holds.",
+     "done": false,
+     "taskIds": [
+      "in1126-2"
+     ],
+     "top": true
+    },
+    {
+     "id": "n26-6",
+     "start": "11:00",
+     "end": "12:00",
+     "title": "E-Commerce L-10",
+     "sub": "Creative Lounge - Heath. You run it. It's still on the calendar on Thanksgiving; cancel it if the office is closed.",
+     "done": false,
+     "meeting": true
+    },
+    {
+     "id": "pp1126-1",
+     "start": "12:00",
+     "end": "12:20",
+     "title": "Promo prep: AD Thanksgiving thank-you email",
+     "sub": "Starts Nov 26. Left to do: Approve final Thanksgiving email after test send. Write the emails from the Promotions tab.",
+     "done": false,
+     "taskIds": []
+    },
+    {
+     "id": "n26-7",
+     "start": "13:00",
+     "end": "13:30",
+     "title": "Black Friday: check the sale is live",
+     "sub": "The first sale email went out yesterday; Black Friday is tomorrow. Check the AD hero images and the sale pages.",
+     "done": false,
+     "top": true
+    },
+    {
+     "id": "n26-8",
+     "start": "13:30",
+     "end": "14:00",
+     "title": "Overdue asks",
+     "sub": "Andrew's Balustrade Designer feedback (was due yesterday) and Criteo's Lower Funnel budget ask (your call).",
+     "done": false,
+     "taskIds": [
+      "in1119-6",
+      "in1125-1"
+     ]
+    },
+    {
+     "id": "n26-9",
+     "start": "14:00",
+     "end": "14:30",
+     "title": "Bug Herds — complete 5 (Rock: under 10)",
+     "sub": "Rock time · 30 min. 6 open. Do these 5: #8889 MANU Smoke: missing colors, #8393 Brands page logo, #8872 #7082, #5328, #5203, #4527 Ideas: weight, #8248 Tory: mockup, then Ethan's approval, #9028 Inside measurements: NetSuite descriptio. New comment on #8988: add a Sales inquiries section.",
+     "done": false
+    },
+    {
+     "id": "n26-10",
+     "start": "14:30",
+     "end": "14:50",
+     "title": "Cases — complete 10",
+     "sub": "Daily · 20 min. 17 open from search 16559, oldest first: 0981370, 0981677, 0981981, 0982016, 0982436, 0982447, 0982829, 0982996, 0983219, 0983380, 0983398, 0983595, 0983573, 0983897, 0984211, 0984261, 0984640. Details on the Cases tab.",
+     "done": false,
+     "taskIds": [
+      "in1125-3"
+     ]
+    },
+    {
+     "id": "n26-11",
+     "start": "14:50",
+     "end": "15:10",
+     "title": "Strety",
+     "sub": "Daily · 20 min.",
+     "done": false
+    },
+    {
+     "id": "n26-12",
+     "start": "15:10",
+     "end": "15:50",
+     "title": "Small asks",
+     "sub": "Reindex columns.html for Andrew, Melissa's Wall Accent URLs and Shutter review, Hayden's vinyl siding A+ thoughts, the BigCommerce Dec 2 invite.",
+     "done": false,
+     "taskIds": [
+      "in1126-3",
+      "in1124-2",
+      "in1124-3",
+      "in1125-2",
+      "in1125-6"
+     ]
+    },
+    {
+     "id": "n26-13",
+     "start": "15:50",
+     "end": "16:10",
+     "title": "Clean up the board",
+     "sub": "Old plan-block tasks are still open: Tasks > Overdue > \"Mark all not needed\".",
+     "done": false
+    },
+    {
+     "id": "n26-14",
+     "start": "16:40",
+     "end": "17:00",
+     "title": "Wrap",
+     "sub": "Daily · 20 min. Log what got done. Tomorrow (Black Friday): AI Training 11:00 (you run it), Team Leads 2:00 (tentative), and the Friday weekly review.",
+     "done": false
+    }
+   ],
+   "log": [
+    {
+     "t": "07:18",
+     "text": "Hourly 7:12: Teams nothing new. Cases & BugHerd: 1 new case (0984640 Flex Trim, queued for the PC), 17 open, 3 fix alerts, 2 FYI; BugHerd 0. Auto: prepped the email and metrics blocks. Hiring: no new replies. Plan top-up: Promo prep block at 12:00. Trim archived Nov 11. Missed-mail sweep: nothing missed.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "08:20",
+     "text": "Hourly 8:12: Teams nothing new; no chat backlog; Auto nothing to take, 1 run row synced; check-in: no meetings to add (L-10 already on the plan, Power Hour cancelled), no new Handshake mail, no replies found, case 0984640 marked no reply needed; hiring: no new applicant mail.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "10:20",
+     "text": "Hourly 10:12: Teams nothing new; no chat backlog; Auto nothing to take, 2 run rows synced; daily check-in wasn't posted by 10:12 (Thanksgiving, PC likely off), task tc1126 added; hiring: no new replies.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "11:25",
+     "text": "Hourly 11:12: Teams nothing new; no chat backlog; Auto nothing to take, 1 run row synced; check-in: nothing to add (L-10 already on the plan), no replies or drafts needed; ads: nothing new in Asana; hiring: no replies, 1 new Indeed digest (Ryan Murphy and 5 others) added to hire1126; daily check-in still not posted; expired the stale case 0982996 Go card.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "12:20",
+     "text": "Hourly 12:12: Teams nothing new; no chat backlog; Cases & BugHerd: 0 new cases (17 open), new Item Group List Prices report today (covered by pr1113-1), BugHerd 0; Auto nothing to take, 1 run row synced; hiring: no new replies or applicant mail; daily check-in still not posted.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "13:25",
+     "text": "Hourly 1:12: Teams nothing new; no chat backlog; Auto prepped 2 blocks (BugHerd 2:00, Cases 2:30: nothing new since yesterday), 1 run row synced; hiring: no new replies or applicant mail; daily check-in still not posted; Team refreshed (Andrew's columns reindex ask added to what you owe him); Promotions: nothing new.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "14:25",
+     "text": "Hourly 2:12: Teams nothing new; no chat backlog; Auto nothing to take, 1 run row synced; check-in: no meetings to add, no new Handshake mail, no replies found in Sent Items, no new drafts needed; hiring: no new replies or applicant mail; daily check-in still not posted.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "15:25",
+     "text": "Hourly 3:12: Teams nothing new; no chat backlog; Auto nothing to take, 1 run row synced; Cases & BugHerd: 0 new cases, no new pricing or alert emails, BugHerd 0; hiring: no new replies or applicant mail; daily check-in still not posted.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "16:18",
+     "text": "Wrap prep (4:12): Thanksgiving, nothing sent and no blocks ticked; 13 inbox asks still open. Friday's first 3: Black Friday sales watch; Barron final check (br1117-6) and manufacturer switch (in1126-1); applicant Teams invites (hire1126). Meetings: 11:00 AI Training (you run it), 2:00 Team Leads (tentative).",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "16:20",
+     "text": "Hourly 4:12: Teams nothing new; no chat backlog; Auto prepped the Wrap block, 1 run row synced; hiring: no new replies or applicant mail; daily check-in never posted today (no replies to record); Team and Promotions refreshed: nothing new.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "17:20",
+     "text": "Hourly 5:12: Teams nothing new (social chat only); no chat backlog; Auto nothing to take, 1 run row synced; hiring: no replies, 1 new Indeed applicant (Michael Ekeocha) added to hire1126; expired the stale case 0983398 Go card.",
+     "kind": "claude",
+     "by": "Claude"
+    }
+   ],
+   "inbox": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkySAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "subject": "Inbox triage — Thursday, Nov 26",
+    "counts": {
+     "people": 15,
+     "other": 8,
+     "waiting": 1,
+     "fyi": 21,
+     "low": 39,
+     "drafts": 0
+    },
+    "people": [
+     {
+      "name": "Daniel M.",
+      "taskIds": [
+       "in1119-2",
+       "in1118-4"
+      ]
+     },
+     {
+      "name": "Ethan S.",
+      "taskIds": [
+       "in1126-1",
+       "in1103-2"
+      ]
+     },
+     {
+      "name": "Rob S.",
+      "taskIds": []
+     },
+     {
+      "name": "Tory K.",
+      "taskIds": []
+     },
+     {
+      "name": "Sam P.",
+      "taskIds": []
+     }
+    ],
+    "other": [
+     "in1126-2",
+     "in1126-3",
+     "in1119-6",
+     "in1125-1",
+     "in1125-6",
+     "in1125-2",
+     "in1125-3",
+     "in1124-2",
+     "in1124-3",
+     "in1120-3"
+    ],
+    "meetings": [],
+    "recap": {
+     "found": false
+    },
+    "waiting": [
+     {
+      "who": "Matthew Durham",
+      "what": "Adding the 3 Primed ReadyGrain Round beam images (\"Yes sir can do\")",
+      "since": "2026-11-25"
+     }
+    ],
+    "fyi": [
+     "Barron: barrondesigns.com and azfauxbeams.com now point to Miva. Ethan okayed Ekena pricing x1.04 for the beam and mantel builders; Daniel is moving social, ads and phone numbers.",
+     "One Inch Increment: Cody's team sets up the missed Barron items early next week (closed for you).",
+     "Pacific Columns PO 06-4052718038 isn't for Order Management; Lauren asked procurement to mark the items inactive.",
+     "Elite Architectural Products download issue is resolved except two failed exports; Ethan is looping Sam in.",
+     "Lauren's Group 4 Claude account move is done; she flags missing skills and the NetSuite import rule.",
+     "Daniel flagged the Google December core update. Ethan thanked you for the Barron cheat sheet.",
+     "Thanksgiving: Daniel is at Clarksville. No meeting recap came yesterday."
+    ]
+   },
+   "pulse": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJvVkyRAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "label": "Wed vs last Wed. Proxy from order confirmations; NetSuite is the source of truth.",
+    "orders": 247,
+    "dollars": 124095.03,
+    "ordersPrev": 367,
+    "dollarsPrev": 226937,
+    "ordersPct": -33,
+    "dollarsPct": -45,
+    "sites": [
+     {
+      "name": "AD",
+      "orders": 203,
+      "dollars": 107918.68,
+      "pct": -46
+     },
+     {
+      "name": "Ekena",
+      "orders": 23,
+      "dollars": 9853.84,
+      "pct": -42
+     },
+     {
+      "name": "Millwork.com",
+      "orders": 18,
+      "dollars": 5362.19,
+      "pct": -32
+     },
+     {
+      "name": "HomeOver",
+      "orders": 2,
+      "dollars": 478.32,
+      "pct": 3
+     },
+     {
+      "name": "FauxBeams",
+      "orders": 1,
+      "dollars": 482,
+      "note": "$28 last wk"
+     }
+    ],
+    "flags": [
+     "All sites well below last Wed; Wed was the day before Thanksgiving.",
+     "Largest: AD 1767082, $8,916: 30 Timberthane rough sawn beams.",
+     "Largest: AD 1767155, $7,254: Heritage Timber rustic sawn beams, Smokey Brown.",
+     "Largest: AD 1767154, $5,588: 3 Timberthane rough sawn beams 264 in.",
+     "4 confirmations for older orders ($1,490) may double count. PacificColumns, BuyManufacturers and MyHomeSupply again returned no emails."
+    ],
+    "week": {
+     "found": true,
+     "label": "Week to date",
+     "start": "2026-11-23",
+     "end": "2026-11-25",
+     "orders": 884,
+     "dollars": 498933.93,
+     "cmpOrders": 1148,
+     "cmpDollars": 687569.92,
+     "days": "3/3",
+     "partial": false,
+     "sites": [
+      {
+       "name": "AD",
+       "orders": 720,
+       "dollars": 419918.55
+      },
+      {
+       "name": "Millwork.com",
+       "orders": 81,
+       "dollars": 38526.62
+      },
+      {
+       "name": "Ekena",
+       "orders": 71,
+       "dollars": 35247.74
+      },
+      {
+       "name": "HomeOver",
+       "orders": 10,
+       "dollars": 4719.94
+      },
+      {
+       "name": "FauxBeams",
+       "orders": 2,
+       "dollars": 521.08
       },
       {
        "name": "Other",
