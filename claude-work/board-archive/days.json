@@ -1,6 +1,6 @@
 {
  "note": "Days archived from Brody's board. Each entry is the day exactly as it was on the board.",
- "cut": "2026-12-03",
+ "cut": "2026-12-04",
  "days": {
   "2026-09-02": {
    "blocks": [
@@ -19922,6 +19922,434 @@
        "name": "FauxBeams",
        "orders": 4,
        "dollars": 136.05
+      },
+      {
+       "name": "Other",
+       "orders": 0,
+       "dollars": 0
+      }
+     ]
+    }
+   }
+  },
+  "2026-12-03": {
+   "blocks": [
+    {
+     "id": "d1203-1",
+     "start": "08:00",
+     "end": "08:20",
+     "title": "Check and respond to emails",
+     "sub": "Daily · 20 min. 15 to-dos from key people (1 new from Tory), 7 other actions, 0 drafts. Work them from the Inbox page.",
+     "done": true,
+     "links": [
+      {
+       "label": "Email: Inbox triage, Dec 3",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSfGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ],
+     "taskIds": []
+    },
+    {
+     "id": "d1203-2",
+     "start": "08:20",
+     "end": "08:40",
+     "title": "Hiring sends: confirm today's phone screens",
+     "sub": "One applicant asked to confirm 9:30 or 1:30: pick one, delete the other hold, send the Teams invite. Send the 3:00 applicant's invite too.",
+     "done": true,
+     "taskIds": [],
+     "top": true
+    },
+    {
+     "id": "d1203-3",
+     "start": "08:40",
+     "end": "09:00",
+     "title": "Review daily metrics & KPIs",
+     "sub": "Daily · 20 min. Wed $187,673 (329 orders), +51% vs last Wed (inflated: day before Thanksgiving). Week to date $909,618.",
+     "done": true,
+     "links": [
+      {
+       "label": "Email: Sales pulse, Dec 3",
+       "href": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSfEAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      }
+     ],
+     "taskIds": []
+    },
+    {
+     "id": "d1203-4",
+     "start": "09:00",
+     "end": "09:30",
+     "title": "Quick answers: PVC wrap pricing and the Athos feed",
+     "sub": "A sales rep needs the 8x5/8x4 PVC column wrap price checked before he quotes. Athos paused AD feed indexing again and needs your confirmation.",
+     "done": true,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-5",
+     "start": "09:30",
+     "end": "10:00",
+     "title": "Phone interview: Jonathan Aleman (hold option)",
+     "sub": "Teams, with Daniel. Hold: one of two options; keep the one he confirms.",
+     "done": true,
+     "meeting": true,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-6",
+     "start": "10:00",
+     "end": "11:00",
+     "title": "G5: fill the Accessories box",
+     "sub": "Week focus for Thursday. Due Fri Dec 4 on the beam and mantel pages. Then re-date or finish the overdue November G5 items.",
+     "done": false,
+     "taskIds": [
+      "g5q1-10",
+      "g5q1-08",
+      "g5q1-09"
+     ],
+     "top": true
+    },
+    {
+     "id": "d1203-7",
+     "start": "11:00",
+     "end": "12:00",
+     "title": "E-Commerce L-10",
+     "sub": "Creative Lounge - Heath. You run it. Power Hour is canceled.",
+     "done": false,
+     "meeting": true,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-8",
+     "start": "13:00",
+     "end": "13:30",
+     "title": "Barron: variant setup and the ads account",
+     "sub": "Tory asked you to look at the variant setup for the new Barron items. The Barron/AZ Faux ads account with Daniel is a day overdue.",
+     "done": false,
+     "taskIds": [
+      "in1203-4",
+      "in1201-3"
+     ],
+     "top": true
+    },
+    {
+     "id": "d1203-9",
+     "start": "13:30",
+     "end": "14:00",
+     "title": "Phone interview: Jonathan Aleman (alternate hold)",
+     "sub": "Teams, with Daniel. Alternate hold; delete it if he takes 9:30.",
+     "done": false,
+     "meeting": true,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-10",
+     "start": "14:00",
+     "end": "14:30",
+     "title": "Cases",
+     "sub": "Daily · 20 min. 27 open from search 16559, oldest first: 0981370, 0981677, 0981981, 0982016, 0982436, 0982447, 0982829, 0982996, 0983219, 0983380, 0983398, 0983573, 0983595, 0983897, 0984211, 0984261, 0984640, 0984862, 0984911, 0985014, 0985352, 0985363, 0985546, 0985687, 0985782, 0985963, 0986032. Details on the Cases tab.",
+     "done": false,
+     "taskIds": [
+      "in1202-2"
+     ]
+    },
+    {
+     "id": "d1203-11",
+     "start": "14:30",
+     "end": "15:00",
+     "title": "Hiring: Indeed picks",
+     "sub": "Daniel forwarded one applicant (\"She seems interesting\"); about 5 more are new; one asked for feedback on his application.",
+     "done": false,
+     "taskIds": [
+      "in1201-5",
+      "hire1202"
+     ],
+     "view": "hiring"
+    },
+    {
+     "id": "d1203-12",
+     "start": "15:00",
+     "end": "15:30",
+     "title": "Phone interview: Cory Tennison",
+     "sub": "Teams, with Daniel. He agreed to 3:00; send the Teams invite this morning.",
+     "done": false,
+     "meeting": true,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-13",
+     "start": "15:30",
+     "end": "16:00",
+     "title": "Small asks",
+     "sub": "Melissa's Shutter section review and Hayden's vinyl siding A+ thoughts.",
+     "done": false,
+     "taskIds": [
+      "in1124-3",
+      "in1125-2"
+     ]
+    },
+    {
+     "id": "d1203-14",
+     "start": "16:00",
+     "end": "16:40",
+     "title": "Bug Herds — complete 5 (Rock: under 10)",
+     "sub": "Rock time · 40 min. 17 open on your list (0 new, 0 with new comments since Thursday). Work them on the BugHerd tab. Only you decide what goes to Web Dev.",
+     "done": false,
+     "taskIds": []
+    },
+    {
+     "id": "d1203-15",
+     "start": "16:40",
+     "end": "17:00",
+     "title": "Wrap",
+     "sub": "Daily · 20 min. Log what got done. Tomorrow: AI Training at 11:00 (you run it), Team Leads at 2:00 (tentative), weekly review. Lauren is out Fri and Mon.",
+     "done": false,
+     "taskIds": []
+    }
+   ],
+   "log": [
+    {
+     "t": "07:40",
+     "text": "Hourly 7:12: Teams nothing new; email and metrics blocks prepped; Cases & BugHerd check: 1 new case (0985942, queued for the PC read; 26 open), 0 pricing, 4 fix alerts, 2 FYI; BugHerd 0 new, 0 comments, 0 moves; hiring 1 message (Julen Zurutuza, feedback ask), 0 drafts; trim archived Nov 18; missed-mail sweep: nothing missed (73 read).",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "08:20",
+     "text": "Hourly 8:12: Teams nothing new; no chat backlog; Auto nothing to take, 1 run row synced; check-in: no new meetings (Power Hour at 11 was cancelled by Daniel, your L-10 still on), no looks-done, 2 case alerts marked no-reply-needed, Handshake nothing new; hiring 0 new replies; new case alert at 8:05 waits for the 12:12 Cases check.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "09:22",
+     "text": "Hourly 9:12: Teams 2 asks (Andrew: how to add Nolan to the Group 2 Notion, and \"help with Notion\" in the check-in); no chat backlog; Auto nothing to take, 5 run rows synced; daily check-in sent 9:12 by the PC (Andrew needs Notion help); hiring 0 candidate replies, 2 updates from your Sent Items (Renee Watters interview team emailed; Jonathan Aleman Dec 3 holds cancelled), 0 drafts.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "10:40",
+     "text": "Hourly 10:12: Teams 1 ask (Tory: ReadyGrain sample SKUs for the new beams, looks handled by your 9:53 answer) and 1 FYI (Garrett thinks he got the beams order); no chat backlog; Auto nothing to take, 4 run rows synced; check-in: Andrew needs Notion help, Lauren social only, Hayden no reply yet; hiring 0 replies, 0 drafts.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "10:43",
+     "text": "Finished: Check and respond to emails",
+     "kind": "auto",
+     "ref": "d1203-1"
+    },
+    {
+     "t": "10:43",
+     "text": "Finished: Hiring sends: confirm today's phone screens",
+     "kind": "auto",
+     "ref": "d1203-2"
+    },
+    {
+     "t": "10:44",
+     "text": "Finished: Review daily metrics & KPIs",
+     "kind": "auto",
+     "ref": "d1203-3"
+    },
+    {
+     "t": "10:44",
+     "text": "Finished: Quick answers: PVC wrap pricing and the Athos feed",
+     "kind": "auto",
+     "ref": "d1203-4"
+    },
+    {
+     "t": "11:25",
+     "text": "Hourly 11:12: Teams 2 asks (Lauren: an easy NetSuite search for open quotes/opps; James Morris: spread CSV uploads across queues, looks handled by your 11:06 reply); no chat backlog; Auto nothing to take, 0 run rows synced; check-in: no new meetings, no looks-done, no new drafts, Handshake nothing new, Hayden no check-in reply yet; ads: Dec 3 daily guard copied (portal read, all groups above 12% growth, Google Ads L7 -8.2%); hiring: 1 Indeed digest (8 applicants), 0 replies, 0 drafts.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "12:20",
+     "text": "Hourly 12:12: Teams nothing new since 11:25; no chat backlog; Auto nothing to take, 3 run rows synced; cases: 1 new (0986032, New Concept Louvers, queued for the PC to read), 27 open (0985942 closed: Kody's in NetSuite); BugHerd no new mail; hiring: 1 new Indeed applicant (Mariah Thompson, resume not read), 0 replies, 0 drafts; check-in: Hayden no reply yet.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "13:30",
+     "text": "Hourly 1:12: Teams nothing new (social only); no chat backlog; Auto prepped the 2:00 Cases block (proposed fix on cs0985782, 4 Go cards waiting), 1 run row synced; check-in: Hayden no reply yet; hiring: 2 new Indeed applicants (Katya Butron-Rangel, Sidney Pavlishin, resumes not read), 0 replies, 0 drafts; team refresh: 1 new you-owe (show Andrew how to add Nolan to the Group 2 Notion), 2 looks-done hints; promotions: nothing new.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "14:30",
+     "text": "Hourly 2:12: Teams 3 asks (Nolan: paid Notion accounts?; Andrew: his AD mobile UX idea, looks handled, email waits on a decision; Zoe: A+ file, looks handled); no chat backlog; Auto nothing to take, 2 run rows synced; check-in: no looks-done, no new meetings, Handshake nothing new, 0 drafts (2 AP price-review replies need your OK first); hiring: Cory Tennison asked for the Teams link, you replied 2:07 it's a phone call (stale Teams draft to delete); Hayden no check-in reply yet.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "15:25",
+     "text": "Hourly 3:12: Teams 1 ask (Nolan: what day the SharePoint folder updates) and 1 FYI (Jordan: Dark Color Warning on the painted-black ForgeCraft brackets, you agreed); no chat backlog; Auto prepped the 4:00 BugHerd block, 2 run rows synced; Cases & BugHerd check: 0 new cases (27 open), 0 new pricing, 0 new alerts; proposed fix + new Go card on cs0984261 (Flex Trim BCB925); BugHerd 0 new, 0 comments, 0 moves; hiring 0 new replies, 0 drafts; check-in: Hayden no reply.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "16:15",
+     "text": "Wrap prep (4:12): Done today: email, metrics, quick answers and the 9:30 slot ticked; Claude prepped Cases (proposed fixes on cs0985782 and cs0984261 wait on your Go) and BugHerd (drafts on #8872, #9028, #9097, #8248); you told Cory it's a phone call and answered Zoe, Jordan, Nolan and Emily in Teams; Tory re-added the 36-47 in Heritage beam sizes in NetSuite. Still open: Andrew's SEO question and his AD mobile UX email (decision with Daniel and Ethan), Lauren's open-quotes search ask, Nolan's paid Notion question, 13 hiring decisions (see hire1203), the G5 Accessories box (due tomorrow, g5q1-10). Tomorrow first 3: 1) 11:00 AI Training (you run it); 2) G5 Accessories box before 11; 3) 2:00 Team Leads (tentative). Lauren is out Fri and Mon.",
+     "kind": "claude",
+     "by": "Claude",
+     "ref": "ho-blk-d1203-15"
+    },
+    {
+     "t": "16:15",
+     "text": "Hourly 4:12: Teams 1 ask (Andrew: would cutting lines on Millwork/HomeOver help SEO?) and 1 FYI (Emily: Barron install PDF out, AmeriCraft in, you agreed); Nolan's SharePoint question looks handled (you said Monday); no chat backlog; Auto prepped the 4:40 Wrap, 0 run rows synced; hiring: 0 new applicants, 0 replies, 0 drafts; check-in: Hayden no reply; team refresh: 2 new you-owe for Andrew (SEO question, AD mobile UX decision); promotions: nothing new.",
+     "kind": "claude",
+     "by": "Claude"
+    },
+    {
+     "t": "17:20",
+     "text": "Hourly 5:12: Teams nothing new since 4:15; no chat backlog; Auto nothing to take, 2 run rows synced; hiring: 0 new applicants, 0 replies, 0 drafts.",
+     "kind": "claude",
+     "by": "Claude"
+    }
+   ],
+   "inbox": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSfGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "subject": "Inbox triage — Thursday, Dec 3",
+    "counts": {
+     "people": 15,
+     "other": 7,
+     "waiting": 0,
+     "fyi": 31,
+     "low": 28,
+     "drafts": 0
+    },
+    "people": [
+     {
+      "name": "Daniel M.",
+      "taskIds": [
+       "in1201-3",
+       "in1119-2",
+       "in1118-4"
+      ]
+     },
+     {
+      "name": "Ethan S.",
+      "taskIds": [
+       "in1103-2"
+      ]
+     },
+     {
+      "name": "Rob S.",
+      "taskIds": []
+     },
+     {
+      "name": "Tory K.",
+      "taskIds": [
+       "in1203-4"
+      ]
+     },
+     {
+      "name": "Sam P.",
+      "taskIds": []
+     }
+    ],
+    "other": [
+     "in1202-2",
+     "in1201-5",
+     "in1202-1",
+     "in1130-2"
+    ],
+    "meetings": [],
+    "recap": {
+     "found": false
+    },
+    "waiting": [],
+    "fyi": [
+     "One Inch Increment: two orders hit by wrong consumption; Brett approved shipping and inventory adjustments; Tory removed the 36\"-47\" BMUH sizes from the sites.",
+     "Justin is uploading the new crosshead descriptions to NetSuite.",
+     "Rob's featherbeams gallery for industrial concepts went to Pod 1; Product Visualization is ready to work on it.",
+     "Tuesday's confirmed phone screen moved to Mon Dec 7, 9:00.",
+     "No meeting recap email for Wednesday."
+    ]
+   },
+   "pulse": {
+    "found": true,
+    "link": "https://outlook.office365.com/owa/?ItemID=AAMkADJhMDgxZWU2LTgyOWItNGQ1Yi04ODVlLWM2OWMzNjZiYmNjNwBGAAAAAABmwyNIACz2SpY5pr7g3vkZBwBCgVnAZCBUTa752dU%2BHcc2AAAAAAEMAABCgVnAZCBUTa752dU%2BHcc2AAJzsSfEAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "label": "Wed vs last Wed. Proxy from order confirmations; NetSuite is the source of truth.",
+    "orders": 329,
+    "dollars": 187672.79,
+    "ordersPrev": 247,
+    "dollarsPrev": 124095,
+    "ordersPct": 33,
+    "dollarsPct": 51,
+    "sites": [
+     {
+      "name": "AD",
+      "orders": 258,
+      "dollars": 162100.97,
+      "pct": 50
+     },
+     {
+      "name": "Ekena",
+      "orders": 42,
+      "dollars": 14883.32,
+      "pct": 51
+     },
+     {
+      "name": "Millwork.com",
+      "orders": 20,
+      "dollars": 5040.17,
+      "pct": -6
+     },
+     {
+      "name": "HomeOver",
+      "orders": 7,
+      "dollars": 5578.82,
+      "note": "$478 last wk"
+     },
+     {
+      "name": "FauxBeams",
+      "orders": 2,
+      "dollars": 69.51,
+      "note": "$482 last wk"
+     }
+    ],
+    "flags": [
+     "The comparison day was the day before Thanksgiving, so % vs last week is inflated.",
+     "Largest: $17,695 Endura-Stone 16\" x 18' round columns (AD).",
+     "Largest: $9,777 Timberthane hand hewn U-beams (AD).",
+     "Largest: $9,484 Heritage Timber salvaged U-beams (AD).",
+     "Pacific Columns, BuyManufacturers and MyHomeSupply: 0 order emails again."
+    ],
+    "week": {
+     "found": true,
+     "label": "Week to date",
+     "start": "2026-11-30",
+     "end": "2026-12-02",
+     "orders": 1319,
+     "dollars": 909618.48,
+     "cmpOrders": 884,
+     "cmpDollars": 498933.93,
+     "days": "3/3",
+     "partial": false,
+     "sites": [
+      {
+       "name": "AD",
+       "orders": 1084,
+       "dollars": 813959.55
+      },
+      {
+       "name": "Millwork.com",
+       "orders": 117,
+       "dollars": 43850.8
+      },
+      {
+       "name": "Ekena",
+       "orders": 98,
+       "dollars": 44665.59
+      },
+      {
+       "name": "HomeOver",
+       "orders": 14,
+       "dollars": 6936.98
+      },
+      {
+       "name": "FauxBeams",
+       "orders": 6,
+       "dollars": 205.56
       },
       {
        "name": "Other",
