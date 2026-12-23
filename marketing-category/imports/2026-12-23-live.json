@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "status": "ready",
+  "status": "imported",
   "source": "search 14260 live pull",
   "total": 32,
   "files": [
@@ -8,7 +8,26 @@
       "name": "2026-12-23-live Assembly-Bill of Materials.csv",
       "recordType": "Assembly/Bill of Materials",
       "rows": 32,
-      "sha256": "5555ca0ea55215a082de7eb72fb8ece8d155dd04ec8bdabda66e482e68615bbe"
+      "sha256": "03d462bc5bc87a257fb05a950ea3eca39aedd01496d83b87b03acf2df93bd30a",
+      "status": "imported",
+      "imported": {
+        "job": "direct record edits (30 rows or fewer rule)",
+        "processed": 14,
+        "updated": 14,
+        "errors": 0,
+        "held": 18,
+        "heldReason": "guessed from description (Faux Hardware -> Brackets & Corbels)",
+        "at": "2026-12-23T21:20:00Z"
+      }
     }
-  ]
+  ],
+  "imported": {
+    "job": "direct record edits",
+    "processed": 14,
+    "updated": 14,
+    "errors": 0,
+    "held": 18,
+    "at": "2026-12-23T21:20:00Z"
+  },
+  "note": "14 Shutters rows filled by direct record edit (value 16). 18 FHPGS gable bracket straps held for Brody's OK (category guessed from description). Search 14260: 32 -> 18."
 }
