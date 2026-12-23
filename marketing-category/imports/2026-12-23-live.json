@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "status": "ready",
+  "source": "search 14260 live pull",
+  "total": 32,
+  "files": [
+    {
+      "name": "2026-12-23-live Assembly-Bill of Materials.csv",
+      "recordType": "Assembly/Bill of Materials",
+      "rows": 32,
+      "sha256": "5555ca0ea55215a082de7eb72fb8ece8d155dd04ec8bdabda66e482e68615bbe"
+    }
+  ]
+}
